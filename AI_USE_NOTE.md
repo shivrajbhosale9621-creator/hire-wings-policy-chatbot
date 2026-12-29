@@ -1,0 +1,7 @@
+# AI Use Note
+
+I used AI to help write the first version of the code, including the policy files, chatbot flow, Streamlit UI, and evaluation script. I then wrote the files myself, ran the code on my laptop, and checked the behaviour against the assignment requirements.
+
+One mistake the AI made was using simple word matching for retrieval instead of proper RAG. That approach could find a policy line when the same words appeared, but it was not how a real document chatbot should work. I caught this while reviewing the design because the chatbot should retrieve relevant policy chunks and answer from them. We changed the design to LangChain RAG: load the policy documents, split them into chunks, create embeddings, store them in FAISS, retrieve similar chunks for the question, block instruction-like chunks, and then let the LLM answer only from the clean retrieved chunks.
+
+Testing found another issue. The LLM answered "6 sick days", but my checker expected the exact phrase "6 days", so it marked a correct answer as FAIL. I fixed the checker to normalize special spaces and allow one word between a number and its unit. After that, the planted wrong-answer run scored 9/10 and the real run scored 10/10.
