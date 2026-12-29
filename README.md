@@ -18,7 +18,7 @@ Create a local `.env` file:
 
 ```text
 GROQ_API_KEY=your_real_key_here
-GROQ_MODEL=openai/gpt-oss-20b
+GROQ_MODEL=openai/gpt-oss-120b
 ```
 
 Never commit `.env` to GitHub. It is listed in `.gitignore`.
