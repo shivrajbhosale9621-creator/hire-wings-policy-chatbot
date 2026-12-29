@@ -1,0 +1,5 @@
+Employees get 12 days of paid leave per year.
+Leave requests need manager approval at least 5 working days in advance.
+Unused paid leave does not carry to the next year.
+Sick leave is separate: 6 days per year.
+A medical note is needed after 2 consecutive sick days.

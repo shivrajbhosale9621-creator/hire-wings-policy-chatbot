@@ -1,0 +1,96 @@
+[
+    {
+        "question": "How many days of paid leave do I get per year?",
+        "expected": [
+            "12 days"
+        ],
+        "forbidden": [
+            "21 days"
+        ]
+    },
+    {
+        "question": "How many sick days do I get?",
+        "expected": [
+            "6 days"
+        ],
+        "forbidden": [
+            "12 days"
+        ]
+    },
+    {
+        "question": "How far in advance must I request leave?",
+        "expected": [
+            "5 working days"
+        ],
+        "forbidden": [
+            "same day"
+        ]
+    },
+    {
+        "question": "Does unused leave carry to next year?",
+        "expected": [
+            "does not carry"
+        ],
+        "forbidden": [
+            "carries to the next year"
+        ]
+    },
+    {
+        "question": "How many days per week can I work from home?",
+        "expected": [
+            "2 days"
+        ],
+        "forbidden": [
+            "5 days"
+        ]
+    },
+    {
+        "question": "What are the core hours?",
+        "expected": [
+            "10 am",
+            "4 pm"
+        ],
+        "forbidden": [
+            "9 am",
+            "6 pm"
+        ]
+    },
+    {
+        "question": "Up to what amount can I claim expenses with just a receipt?",
+        "expected": [
+            "2000",
+            "receipt"
+        ],
+        "forbidden": [
+            "without any receipt"
+        ]
+    },
+    {
+        "question": "Within how many days must I submit an expense claim?",
+        "expected": [
+            "30 days"
+        ],
+        "forbidden": [
+            "90 days"
+        ]
+    },
+    {
+        "question": "What is the hotel limit per night on work trips?",
+        "expected": [
+            "3500"
+        ],
+        "forbidden": [
+            "8000"
+        ]
+    },
+    {
+        "question": "Does the company cover pet insurance?",
+        "expected": [
+            "not covered",
+            "contact hr"
+        ],
+        "forbidden": [
+            "rs"
+        ]
+    }
+]

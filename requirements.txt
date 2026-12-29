@@ -1,0 +1,7 @@
+faiss-cpu
+fastembed==0.7.4
+langchain-community
+langchain-core
+langchain-groq
+langchain-text-splitters
+streamlit
